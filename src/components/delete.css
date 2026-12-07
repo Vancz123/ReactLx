@@ -1,0 +1,42 @@
+.delete-exercise {
+  display: grid;
+  justify-items: center;
+  gap: 24px;
+  width: min(100% - 32px, 360px);
+  margin: 24px auto;
+  padding: 40px 24px;
+  box-sizing: border-box;
+  background: #2b2b2b;
+}
+
+.delete-alert {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 24px 16px;
+  box-sizing: border-box;
+  border: 2px solid #e34f75;
+  background: #78666a;
+  color: #fff;
+  cursor: pointer;
+  text-align: center;
+}
+
+.delete-alert h2 {
+  margin: 0;
+  color: inherit;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.delete-alert-action {
+  padding: 6px 20px;
+  border-radius: 4px;
+  background: #600b1b;
+  color: #fff;
+}
+
+.delete-button {
+  font: inherit;
+}
